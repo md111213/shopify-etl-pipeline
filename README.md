@@ -13,7 +13,9 @@ This project demonstrates an end-to-end ETL pipeline using Shopify, Fivetran, Sn
 - Shopify
 - Fivetran
 - Snowflake
+- SQL
 - Power BI
+- Excel
 
  Repository Structure
 
@@ -24,12 +26,13 @@ This repository will contain:
 - Snowflake Scripts
 - Power BI Dashboard
 - Documentation
+- Screenshot
 
  Completed
 
 - [x] Repository Created
-- [ ] Dataset Added
-- [ ] Snowflake Setup
-- [ ] SQL Queries
-- [ ] Dashboard
-- [ ] Documentation
+- [x] Dataset Added
+- [x] Snowflake Setup
+- [x] SQL Queries
+- [x] Dashboard
+- [x] Documentation
