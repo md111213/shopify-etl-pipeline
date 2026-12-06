@@ -10,5 +10,3 @@ This folder contains project documentation.
 - Business Problem
 - Project Summary
 
-Status
- In Progress
