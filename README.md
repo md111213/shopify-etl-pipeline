@@ -4,9 +4,6 @@
 
 This project demonstrates an end-to-end ETL pipeline using Shopify, Fivetran, Snowflake, SQL, Excel, and Power BI.
 
- Status
-
- Project In Progress
 
  Tools & Technologies
 
